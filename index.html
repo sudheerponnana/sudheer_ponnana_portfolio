@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sudheer Kumar Ponnana</title>
+<meta name="description" content="Sudheer Kumar Ponnana — Lead Azure Data Engineer. Databricks, Data Factory, Delta Lake, Spark and AI data tooling.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE personal site of a senior data engineer: confident, exact, uncluttered
+   IDEA a medallion lakehouse: raw sources refined through bronze, silver and gold layers
+   PICTURE the pipeline drawn large in the hero, sources flowing to bronze, silver, gold and AI
+   COLOUR deep lake teal ground, bronze #c9824a, silver #b9c4cc, gold #e8b931 as the one accent
+   TYPE Archivo wide 800 for names and titles + Inter for text
+   LAYOUT hero: name across the top, pipeline full width below; then project cards in two columns, stacked under 600px */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a1a1d);--ink:light-dark(#0d1f22,#e7efee);--mute:light-dark(#4b5f62,#9fb3b3);--line:light-dark(#d9e2e1,#21393b);--card:light-dark(#f4f8f7,#0f2326);--lake:#0b2e33;--lake2:#0f3c42;--bronze:#c9824a;--silver:#b9c4cc;--gold:#e8b931;--link:light-dark(#0b6b74,#7fd3d9)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;font-stretch:112%;letter-spacing:-.02em;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:12px}
+a{color:var(--link)}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.lead{color:var(--mute);max-width:64ch;margin:0 0 28px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:5;background:var(--lake);color:#fff;border-bottom:1px solid #ffffff1a}
+.nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;padding:12px max(5vw,16px)}
+.nav b{font-family:Archivo,sans-serif;font-stretch:112%;font-size:17px;margin-right:auto}
+.nav a{color:#d8e8e8;text-decoration:none;font-size:15px;padding:8px 2px}
+.nav a:hover,.nav a:focus-visible{color:var(--gold)}
+@media(max-width:600px){.nav .wrap{gap:0 14px}.nav b{width:100%}.nav a{font-size:14px}}
+</style>
+<nav class="nav"><div class="wrap">
+  <b>Sudheer Kumar Ponnana</b>
+  <a href="#projects">Projects</a>
+  <a href="#ai">AI architectures</a>
+  <a href="#experience">Experience</a>
+  <a href="#skills">Skills</a>
+  <a href="#certifications">Certifications</a>
+  <a href="#contact">Contact</a>
+</div></nav>
+
+<style>
+.hero{background:linear-gradient(180deg,var(--lake),var(--lake2));color:#f2f7f6}
+.hero .top{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px 48px;align-items:end}
+.hero h1{font-size:clamp(38px,6vw,68px);font-weight:800}
+.hero h1 span{display:block;font-size:.42em;font-weight:600;color:var(--silver);margin-top:14px;letter-spacing:-.01em}
+.hero p{margin:0;color:#cfe0df;max-width:52ch}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:20px}
+.facts div{border-top:2px solid var(--gold);padding-top:8px}
+.facts strong{display:block;font-family:Archivo,sans-serif;font-stretch:112%;font-size:clamp(26px,3vw,34px);color:#fff;line-height:1.1}
+.facts small{font-size:13px;color:#b9cfcf}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:6px;font-weight:600;text-decoration:none}
+.btn.p{background:var(--gold);color:#1b1500}
+.btn.s{border:1px solid #ffffff55;color:#fff}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.pipe{position:relative;height:300px;margin-top:36px}
+.pipe svg{position:absolute;inset:0;width:100%;height:100%}
+.pipe text{font-family:Inter,sans-serif}
+@media(max-width:860px){.hero .top{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.pipe{height:560px}}
+</style>
+<header class="hero band" id="about">
+  <div class="wrap">
+    <div class="top">
+      <h1>Sudheer Kumar Ponnana<span>Lead Azure Data Engineer · Bangalore, India</span></h1>
+      <div>
+        <p>I design and build lakehouse platforms on Azure: ingestion with Data Factory, transformation with Databricks and Spark, governed Delta Lake layers, and CI/CD through Azure DevOps. I also design GenAI systems on Azure: RAG, multi-agent orchestration, text-to-SQL and document intelligence on top of that data.</p>
+        <div class="facts">
+          <div><strong>12+</strong><small>years in data and cloud</small></div>
+          <div><strong>11</strong><small>Microsoft and Databricks certifications</small></div>
+          <div><strong>IIT</strong><small>Roorkee PG, Data Science and AI</small></div>
+        </div>
+        <div class="cta">
+          <a class="btn p" href="#projects">See projects</a>
+          <a class="btn s" href="#contact">Hire me for freelance work</a>
+        </div>
+      </div>
+    </div>
+    <div class="pipe" aria-label="Medallion lakehouse pipeline: sources flow through bronze, silver and gold layers to analytics and AI"><svg id="pipe"></svg></div>
+  </div>
+</header>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.pj{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:24px;display:flex;flex-direction:column;gap:12px}
+.pj header{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:baseline;justify-content:space-between}
+.pj h3{font-size:clamp(21px,2.2vw,25px)}
+.st{font-size:13px;font-weight:600;padding:3px 10px;border-radius:99px;white-space:nowrap}
+.st.live{background:color-mix(in srgb,var(--gold) 28%,transparent)}
+.st.dev{background:color-mix(in srgb,var(--bronze) 26%,transparent)}
+.st.early{background:color-mix(in srgb,var(--silver) 35%,transparent)}
+.pj .ctx{font-size:14px;color:var(--mute);margin:0}
+.pj p{margin:0}
+.pj ul{margin:0;padding-left:20px}
+.pj li{margin:3px 0}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+.tags span{font-size:13px;border:1px solid var(--line);border-radius:4px;padding:2px 8px;background:var(--bg)}
+.layer{display:flex;gap:4px;height:6px;border-radius:3px;overflow:hidden}
+.layer i{flex:1}
+@media(max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="projects">
+  <div class="wrap">
+    <h2>Projects</h2>
+    <p class="lead">Client delivery and my own builds. Client work is described without confidential names or figures.</p>
+    <div class="grid" id="pjs"></div>
+  </div>
+</section>
+
+<style>
+.ai{border-top:1px solid var(--line)}
+.ag{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.ac{border:1px solid var(--line);border-radius:10px;padding:22px;display:flex;flex-direction:column;gap:12px;background:var(--bg)}
+.ac header{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:baseline;justify-content:space-between}
+.ac h3{font-size:clamp(19px,2vw,22px)}
+.ac .pat{font-size:14px;color:var(--mute);margin:0}
+.ac p{margin:0}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:12px;border-radius:8px;background:var(--card);font-size:13px}
+.flow span{background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:3px 8px}
+.flow span:last-child{border-color:var(--gold);background:color-mix(in srgb,var(--gold) 18%,var(--bg))}
+.flow i{font-style:normal;color:var(--bronze);font-weight:700}
+.ac ul{margin:0;padding-left:20px}
+.ac li{margin:3px 0}
+@media(max-width:760px){.ag{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band ai" id="ai">
+  <div class="wrap">
+    <h2>GenAI architectures on Azure</h2>
+    <p class="lead">Eight enterprise GenAI patterns I have designed end to end, from data flow to security and monitoring. Each card shows how far it has gone: designed, built or deployed.</p>
+    <div class="ag" id="ais"></div>
+  </div>
+</section>
+
+<style>
+.exp{background:var(--card);border-block:1px solid var(--line)}
+.tl{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.tl li{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:4px 32px;padding:22px 0;border-top:1px solid var(--line)}
+.tl li:first-child{border-top:0}
+.tl time{font-family:Archivo,sans-serif;font-stretch:112%;font-weight:700;font-size:20px;white-space:nowrap;min-width:9.5em}
+.tl h3{font-size:21px;margin-bottom:6px}
+.tl p{margin:0;color:var(--mute)}
+@media(max-width:600px){.tl li{grid-template-columns:minmax(0,1fr)}.tl time{font-size:17px}}
+</style>
+<section class="band exp" id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <ol class="tl">
+      <li><time>2022 – now</time><div><h3>Application Developer, Azure Data Engineer · IBM</h3><p>Lead data engineering on a client lakehouse: Databricks and Data Factory pipelines, Delta Lake modelling, performance tuning and release automation with Azure DevOps.</p></div></li>
+      <li><time>2020 – 2022</time><div><h3>Senior Consultant · NTT DATA</h3><p>Built Azure data platform solutions for enterprise clients, from ingestion through curated reporting layers.</p></div></li>
+      <li><time>Earlier</time><div><h3>Data, analytics and application development</h3><p>Years of application development and analytics work that grew into cloud data engineering.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<style>
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:24px 32px}
+.sk h3{font-size:18px;margin-bottom:10px;padding-bottom:8px;border-bottom:3px solid var(--c)}
+.sk p{margin:0;color:var(--mute)}
+</style>
+<section class="band" id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <div class="sk">
+      <div style="--c:var(--bronze)"><h3>Ingest</h3><p>Azure Data Factory, Blob and ADLS Gen2, REST and file sources, incremental and CDC-style loads</p></div>
+      <div style="--c:var(--silver)"><h3>Transform</h3><p>Azure Databricks, PySpark, Spark SQL, Delta Lake, medallion lakehouse design</p></div>
+      <div style="--c:var(--gold)"><h3>Serve and ship</h3><p>Curated gold models for BI, Azure DevOps CI/CD, environment promotion, monitoring</p></div>
+      <div style="--c:var(--link)"><h3>AI on data</h3><p>Azure OpenAI, Microsoft Foundry, Azure AI Search, RAG, multi-agent systems, MCP, function calling, text-to-SQL, Document Intelligence, FastAPI</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.certs{background:var(--lake);color:#eef5f4}
+.certs h2{color:#fff}
+.cl{display:grid;grid-template-columns:repeat(auto-fit,minmax(16em,1fr));gap:10px}
+.cl div{border:1px solid #ffffff26;border-radius:8px;padding:12px 14px;display:flex;gap:12px;align-items:center}
+.cl b{font-family:Archivo,sans-serif;font-stretch:112%;color:var(--gold);white-space:nowrap;font-size:15px;min-width:4.6em}
+.cl span{font-size:15px;color:#d5e4e3}
+.cl .top{grid-column:1/-1;border-color:var(--gold);background:#e8b93114}
+</style>
+<section class="band certs" id="certifications">
+  <div class="wrap">
+    <h2>Certifications</h2>
+    <div class="cl" id="cl"></div>
+  </div>
+</section>
+
+<style>
+.ct{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px 48px;align-items:start}
+.ct dl{margin:0;display:grid;grid-template-columns:max-content minmax(0,1fr);gap:10px 20px}
+.ct dt{color:var(--mute)}
+.ct dd{margin:0;font-weight:600;overflow-wrap:anywhere}
+footer{border-top:1px solid var(--line);padding:20px max(5vw,16px);font-size:14px;color:var(--mute)}
+@media(max-width:760px){.ct{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="contact">
+  <div class="wrap ct">
+    <div>
+      <h2>Work with me</h2>
+      <p class="lead">Open to freelance and contract work on Azure Databricks, Data Factory and lakehouse projects, plus AI tooling on enterprise data. Hourly or fixed-scope engagements, remote.</p>
+    </div>
+    <dl id="contacts">
+      <dt>Location</dt><dd>Bangalore, India (IST, UTC+5:30)</dd>
+      <dt>Focus</dt><dd>Azure lakehouse builds, migrations, pipeline tuning, AI data tools</dd>
+    </dl>
+  </div>
+</section>
+<footer><div class="wrap">© 2026 Sudheer Kumar Ponnana</div></footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+const projects=[
+ {t:'Enterprise lakehouse on Azure Databricks',ctx:'IBM · global consumer goods client',st:['live','In production'],
+  d:'Data engineering on a client lakehouse that feeds business reporting across markets.',
+  pts:['Data Factory pipelines landing source data into bronze Delta tables','Databricks and PySpark jobs refining data into silver and gold layers','Release automation and environment promotion with Azure DevOps CI/CD'],
+  tags:['Azure Databricks','Data Factory','Delta Lake','PySpark','Azure DevOps']},
+ {t:'AI data mapping copilot',ctx:'Personal build · inspired by TextQL and DataMate',st:['dev','In development'],
+  d:'A multi-agent app that takes a new dataset from raw files to a loaded, documented model, built to fix gaps I found in existing tools.',
+  pts:['Agents for exploratory analysis of Excel sources, profiling and logical mapping','Generates an ERD and loads the mapped data into Databricks','Runs on Azure Blob and Azure OpenAI, with AWS connectivity planned; open-source parts wherever possible'],
+  tags:['Multi-agent','RAG','Azure OpenAI','Databricks','Python']},
+ {t:'Low-cost PDF to JSON extraction',ctx:'Personal build · document AI',st:['dev','In development'],
+  d:'A pipeline that reads PDFs and returns exact text as clean, well-structured JSON, aiming to replace a costly commercial OCR service.',
+  pts:['Benchmarked pdfplumber, pdf2image with PaddleOCR, Docling, local LLMs via Ollama and AWS Textract','Picks the right extractor per page type: digital text versus scanned image','Normalises the output into a consistent JSON schema for downstream use'],
+  tags:['Python','OCR','PaddleOCR','Docling','AWS Textract']},
+ {t:'Open-source voice assistant',ctx:'Personal build · speech AI',st:['early','Early build'],
+  d:'A voice assistant that listens to spoken questions and answers them, built only from free and open-source components.',
+  pts:['Speech-to-text, language model and text-to-speech stages chained in one loop','Runs without paid APIs'],
+  tags:['Speech-to-text','LLM','Text-to-speech','Open source']}
+];
+const layer='<div class="layer" aria-hidden="true"><i style="background:var(--bronze)"></i><i style="background:var(--silver)"></i><i style="background:var(--gold)"></i></div>';
+document.getElementById('pjs').innerHTML=projects.map(p=>`<article class="pj">${layer}<header><h3>${esc(p.t)}</h3><span class="st ${p.st[0]}">${esc(p.st[1])}</span></header><p class="ctx">${esc(p.ctx)}</p><p>${esc(p.d)}</p><ul>${p.pts.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><div class="tags">${p.tags.map(x=>`<span>${esc(x)}</span>`).join('')}</div></article>`).join('');
+
+const ai=[
+ {t:'Enterprise multi-agent orchestration platform',pat:'Multi-agent · supervisor pattern',
+  d:'A supervisor agent reads each request, hands parts to specialist agents and merges their answers into one response.',
+  flow:['User request','Supervisor agent','Docs, analytics, data-ops and API agents','Merged answer'],
+  pts:['Task decomposition, routing and sequential, parallel or conditional orchestration','Agent tools as Python functions, REST APIs and MCP servers','RAG over Azure AI Search; analytics from Databricks and Azure SQL','Entra ID, RBAC, Managed Identity, Key Vault; tracing in Application Insights'],
+  tags:['Microsoft Foundry','Agent Framework','Azure OpenAI','MCP','FastAPI']},
+ {t:'Self-healing data pipeline assistant',pat:'Agentic AI · operations',
+  d:'An agent that investigates Data Factory and Databricks failures, finds the root cause and proposes or runs a fix with human approval.',
+  flow:['Pipeline failure','Event Grid','Service Bus','Agent + RAG','Approved fix'],
+  pts:['Tools pull Databricks job runs, cluster logs and ADF activity details over REST','RAG over past incidents, runbooks and known resolutions','Diagnoses schema drift, auth, cluster, data quality and connectivity failures','Retries, audit log and human sign-off for sensitive actions'],
+  tags:['Azure OpenAI','Foundry Agent Service','Databricks','Data Factory','Azure Monitor']},
+ {t:'Document intelligence and RAG assistant',pat:'Retrieval-augmented generation',
+  d:'Grounded question answering over PDFs, Word files and scans, with sources cited on every answer.',
+  flow:['Blob Storage','Document Intelligence','Chunk + embed','AI Search hybrid','GPT answer + sources'],
+  pts:['Ingestion with Python and Azure Functions; OCR, layout and table extraction','Configurable chunk size, overlap and metadata enrichment','Vector, keyword and hybrid retrieval with relevance filtering','FastAPI orchestration with fallbacks; Streamlit front end'],
+  tags:['Azure OpenAI','Azure AI Search','Document Intelligence','FastAPI','Streamlit']},
+ {t:'Conversational analytics with text-to-SQL',pat:'Natural language to SQL',
+  d:'Business users ask questions in plain language and get validated, read-only SQL results explained back to them.',
+  flow:['Question','Schema retrieval','SQL generation','Validation','Databricks SQL','Answer'],
+  pts:['Table, column and business-term metadata retrieved from Azure AI Search','Syntax checks, approved-table lists and read-only enforcement','Conversation history for follow-up questions','Role-based data access and audit logging'],
+  tags:['Azure OpenAI','Databricks SQL Warehouse','Azure SQL','RAG','Entra ID']},
+ {t:'Multimodal document processing platform',pat:'Multimodal AI',
+  d:'Turns invoices, purchase orders, contracts, forms and photos into validated JSON ready for downstream systems.',
+  flow:['Blob Storage','Document Intelligence + vision model','Validated JSON','Azure SQL / Databricks'],
+  pts:['OCR, tables and key-value pairs, plus vision models for complex images','Document classification and status tracking','Validation rules, normalisation and confidence-based exception queues','Use cases: invoices, purchase orders, contracts, image inspection'],
+  tags:['Azure OpenAI vision','Document Intelligence','Azure Functions','Azure SQL','Databricks']},
+ {t:'Enterprise API and function-calling assistant',pat:'Tool use · function calling',
+  d:'Lets people query and act on ERP and business systems in natural language, with authorisation on every call.',
+  flow:['Request','Function calling','MCP tools','API Management','ERP','Approval for writes'],
+  pts:['Azure Functions hold business logic; API Management handles routing, throttling and auth','Purchase order lookup, inventory status and other ERP operations','Structured input and output validation','Human approval for write operations; full execution audit'],
+  tags:['Azure OpenAI','MCP','API Management','Azure Functions','Key Vault']},
+ {t:'Event-driven GenAI for operations',pat:'Event-driven architecture',
+  d:'Operational events trigger near-real-time AI analysis, summaries and notifications.',
+  flow:['Event Grid / Service Bus','Azure Functions','GPT + RAG','Notification'],
+  pts:['Asynchronous, message-driven processing','Retry policies, dead-letter handling and idempotent consumers','Context from past incidents and docs via Azure AI Search','Use cases: pipeline failures, incident alerts, anomaly summaries'],
+  tags:['Event Grid','Service Bus','Azure Functions','Azure OpenAI','Application Insights']},
+ {t:'Domain model customisation and fine-tuning',pat:'Custom LLM',
+  d:'Adapts foundation models to specialised enterprise tasks and measures the gain against the base model.',
+  flow:['Curated data','Foundry model catalog','Fine-tune','Evaluate vs baseline','Versioned endpoint'],
+  pts:['Dataset curation, cleaning, formatting and validation in Python','Evaluation on task accuracy, response quality and consistency','Model versioning and deployment lifecycle','Monitoring and responsible AI controls'],
+  tags:['Microsoft Foundry','Azure OpenAI','Azure Machine Learning','Python']}
+];
+document.getElementById('ais').innerHTML=ai.map(p=>`<article class="ac"><header><h3>${esc(p.t)}</h3><span class="st ${p.st?p.st[0]:'early'}">${esc(p.st?p.st[1]:'Designed')}</span></header><p class="pat">${esc(p.pat)}</p><p>${esc(p.d)}</p><div class="flow" aria-label="Flow">${p.flow.map(esc).map(x=>`<span>${x}</span>`).join('<i aria-hidden="true">→</i>')}</div><ul>${p.pts.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><div class="tags">${p.tags.map(x=>`<span>${esc(x)}</span>`).join('')}</div></article>`).join('');
+
+const certs=[
+ ['Expert','Microsoft Certified: Azure Solutions Architect Expert',1],
+ ['DP-203','Azure Data Engineer Associate'],['DP-700','Fabric Data Engineer Associate'],
+ ['Databricks','Data Engineer Associate'],['AZ-104','Azure Administrator'],
+ ['AZ-204','Azure Developer'],['AI-102','Azure AI Engineer'],
+ ['DP-100','Azure Data Scientist'],['AZ-220','Azure IoT Developer'],
+ ['AI-900','Azure AI Fundamentals'],['DP-900','Azure Data Fundamentals'],
+ ['IIT Roorkee','Post Graduate Certificate, Applied Data Science and AI',1]
+];
+document.getElementById('cl').innerHTML=certs.map(c=>`<div${c[2]?' class="top"':''}><b>${esc(c[0])}</b><span>${esc(c[1])}</span></div>`).join('');
+
+const s=document.getElementById('pipe');
+const stages=[
+ {n:'Sources',sub:'Files, APIs, ERP',f:'#5f8a8d'},
+ {n:'Bronze',sub:'Raw, as landed',f:'#c9824a'},
+ {n:'Silver',sub:'Cleaned, conformed',f:'#b9c4cc'},
+ {n:'Gold',sub:'Business-ready',f:'#e8b931'},
+ {n:'BI and AI',sub:'Reports, agents, ML',f:'#7fd3d9'}
+];
+const tools=['Data Factory','Databricks','Delta Lake','Spark','Azure OpenAI'];
+const draw=()=>{
+ const W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;
+ const v=W<560,n=stages.length;let out='';
+ const pos=stages.map((_,i)=>v?{x:W*0.3,y:56+i*(H-112)/(n-1)}:{x:56+i*(W-112)/(n-1),y:H*0.42});
+ const r=Math.min(v?44:(W-112)/(n-1)*0.36,58);
+ out+=`<defs><linearGradient id="fl" x1="0" x2="${v?0:1}" y1="0" y2="${v?1:0}"><stop offset="0" stop-color="#5f8a8d"/><stop offset=".5" stop-color="#b9c4cc"/><stop offset="1" stop-color="#e8b931"/></linearGradient></defs>`;
+ const a=pos[0],b=pos[n-1];
+ out+=`<line x1="${a.x}" y1="${a.y}" x2="${b.x}" y2="${b.y}" stroke="url(#fl)" stroke-width="10" stroke-linecap="round" opacity=".55"/>`;
+ out+=`<line id="flow" x1="${a.x}" y1="${a.y}" x2="${b.x}" y2="${b.y}" stroke="#fff" stroke-width="3" stroke-dasharray="4 22" stroke-linecap="round" opacity=".7"/>`;
+ stages.forEach((st,i)=>{
+  const p=pos[i],w=r*1.5,h=r*1.25,e=r*0.32;
+  const x=p.x-w/2,y=p.y-h/2;
+  out+=`<ellipse cx="${p.x}" cy="${y+h+e*0.9}" rx="${w*0.62}" ry="${e*0.55}" fill="#00000040"/>`;
+  out+=`<path d="M${x} ${y} v${h} a${w/2} ${e} 0 0 0 ${w} 0 v${-h} z" fill="${st.f}"/>`;
+  out+=`<path d="M${x+w*0.62} ${y} v${h} a${w/2} ${e} 0 0 0 ${w*0.38} ${-e*0.75} v${-h} z" fill="#00000026"/>`;
+  out+=`<ellipse cx="${p.x}" cy="${y}" rx="${w/2}" ry="${e}" fill="${st.f}" stroke="#ffffff99" stroke-width="1.5"/>`;
+  out+=`<ellipse cx="${p.x}" cy="${y}" rx="${w/2-5}" ry="${e-3}" fill="#ffffff2e"/>`;
+  const tx=v?p.x+w/2+18:p.x,ty=v?p.y-4:y+h+e+30,anc=v?'start':'middle';
+  out+=`<text x="${tx}" y="${ty}" text-anchor="${anc}" fill="#ffffff" font-size="17" font-weight="600">${esc(st.n)}</text>`;
+  out+=`<text x="${tx}" y="${ty+20}" text-anchor="${anc}" fill="#b9cfcf" font-size="14">${esc(st.sub)}</text>`;
+  if(i<n-1){
+   const q=pos[i+1],mx=(p.x+q.x)/2,my=(p.y+q.y)/2;
+   const lx=v?mx+w/2+18:mx,ly=v?my+5:y-e-16;
+   out+=`<text x="${lx}" y="${ly}" text-anchor="${anc}" fill="#e8b931" font-size="14">${esc(tools[i])}</text>`;
+  }
+ });
+ s.innerHTML=out;
+};
+const ro=new ResizeObserver(draw);ro.observe(s);draw();
+
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(!reduce){let off=0;const tick=()=>{off-=0.6;const f=document.getElementById('flow');if(f)f.setAttribute('stroke-dashoffset',off);requestAnimationFrame(tick)};requestAnimationFrame(tick)}
+}
+</script>
+</body>
+</html>
