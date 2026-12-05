@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sudheer Kumar Ponnana</title>
+<meta name="description" content="Sudheer Kumar Ponnana: Lead Azure Data Engineer and Solution Architect. Microsoft Fabric, Azure Databricks, Data Factory, Synapse, Azure AI Foundry, RAG and AI agents.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE confident personal site for a data and GenAI engineer: bright, modern, lively
+   IDEA a live data platform console: pipelines running, layers filling, AI answering
+   PICTURE hero console card with animated bronze/silver/gold/AI pipeline bars and floating badges
+   COLOUR white ground, electric indigo #4f46e5 lead, cyan #06b6d4 support, coral #ff5c7a accent; deep #0b0f1f at night
+   TYPE Plus Jakarta Sans 800 for headlines, 400-600 for text
+   LAYOUT hero text left, console right on laptop; stacked text then console on phone; sections in full-width bands */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b0f1f);--bg2:light-dark(#f5f6ff,#11162b);--ink:light-dark(#0f1226,#eef0ff);--mute:light-dark(#545a78,#a3a9c9);--line:light-dark(#e4e6f5,#232a48);--card:light-dark(#ffffff,#141a33);--pri:#4f46e5;--cy:#06b6d4;--co:#ff5c7a;--grad:linear-gradient(120deg,#4f46e5,#06b6d4);--bronze:#d08a52;--silver:#a8b4c4;--gold:#f2b632}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{letter-spacing:-.025em;line-height:1.08;margin:0;text-wrap:balance;font-weight:800}
+h2{font-size:clamp(30px,4vw,44px);margin-bottom:12px}
+a{color:var(--pri)}
+.wrap{max-width:1200px;margin:0 auto}
+.band{padding:clamp(56px,7vw,104px) max(5vw,16px)}
+.lead{color:var(--mute);max-width:62ch;margin:0 0 36px;font-size:17px}
+.gt{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 24px;border-radius:999px;font-weight:700;text-decoration:none;transition:transform .2s,box-shadow .2s}
+.btn.p{background:var(--grad);color:#fff;box-shadow:0 10px 30px -10px #4f46e5aa}
+.btn.p:hover{transform:translateY(-2px);box-shadow:0 16px 36px -10px #4f46e5cc}
+.btn.s{border:1.5px solid var(--line);color:var(--ink);background:var(--card)}
+.btn.s:hover{border-color:var(--pri);transform:translateY(-2px)}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--cy);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.prog{position:fixed;top:0;left:0;height:3px;width:0;background:var(--grad);z-index:20}
+.nav{position:sticky;top:0;z-index:10;transition:background .3s,box-shadow .3s}
+.nav.on{background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line)}
+.nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 26px;padding:14px max(5vw,16px)}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px;color:var(--ink);text-decoration:none;margin-right:auto}
+.logo i{width:36px;height:36px;border-radius:10px;background:var(--grad);color:#fff;display:grid;place-items:center;font-style:normal;font-size:15px}
+.nav a.l{color:var(--mute);text-decoration:none;font-weight:600;font-size:15px;padding:8px 0;position:relative}
+.nav a.l::after{content:"";position:absolute;left:0;bottom:2px;height:2px;width:0;background:var(--grad);transition:width .25s}
+.nav a.l:hover{color:var(--ink)}.nav a.l:hover::after{width:100%}
+.nav .btn{min-height:40px;padding:0 18px;font-size:14px}
+@media(max-width:760px){.nav .wrap{gap:0 16px}.logo{width:100%;margin-bottom:4px}.nav a.l{font-size:14px}.nav .btn{display:none}}
+</style>
+<div class="prog" id="prog"></div>
+<nav class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top"><i>SP</i>Sudheer Ponnana</a>
+  <a class="l" href="#work">Projects</a>
+  <a class="l" href="#experience">Experience</a>
+  <a class="l" href="#skills">Skills</a>
+  <a class="l" href="#certifications">Certifications</a>
+  <a class="btn p" href="#contact">Contact me</a>
+</div></nav>
+
+<style>
+.hero{position:relative;overflow:hidden;padding-top:clamp(28px,4vw,56px)}
+.blob{position:absolute;border-radius:50%;filter:blur(70px);opacity:.45;z-index:0;animation:drift 16s ease-in-out infinite alternate}
+.b1{width:480px;height:480px;background:#4f46e5;top:-160px;right:-80px}
+.b2{width:380px;height:380px;background:#06b6d4;bottom:-140px;left:-100px;animation-delay:-6s}
+.b3{width:260px;height:260px;background:#ff5c7a;top:40%;left:45%;opacity:.22;animation-delay:-10s}
+@keyframes drift{to{transform:translate(60px,40px) scale(1.15)}}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:48px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-size:14px;font-weight:600;color:var(--mute)}
+.pill b{width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 0 #22c55e88;animation:ping 2s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 10px #22c55e00}100%{box-shadow:0 0 0 0 #22c55e00}}
+.hero h1{font-size:clamp(40px,5.6vw,66px);margin:20px 0 16px}
+.role{display:block;min-height:1.1em}
+.role span{display:inline-block;animation:up .5s both}
+@keyframes up{from{opacity:0;transform:translateY(14px)}}
+.hero p{color:var(--mute);font-size:18px;max-width:54ch;margin:0}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:36px}
+.stats strong{display:block;font-size:clamp(30px,3.4vw,40px);font-weight:800;line-height:1}
+.stats small{color:var(--mute);font-size:14px}
+@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero band" id="top">
+  <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+  <div class="wrap">
+    <div>
+      <span class="pill"><b></b>Open to new opportunities</span>
+      <h1>Hi, I'm Sudheer.<span class="role gt" id="role"><span>Lead Azure Data Engineer</span></span></h1>
+      <p>Lead Azure Data Engineer and Solution Architect. I design lakehouse platforms on Microsoft Fabric, Azure Databricks, Data Factory and Synapse, and deploy enterprise GenAI on top of them with Azure AI Foundry, RAG, AI agents and MCP.</p>
+      <div class="cta">
+        <a class="btn p" href="#work">Explore my work →</a>
+        <a class="btn s" href="#contact">Let's talk</a>
+      </div>
+      <div class="stats">
+        <div><strong class="gt"><span data-n="12">12</span>+</strong><small>years in data and cloud</small></div>
+        <div><strong class="gt"><span data-n="15">15</span></strong><small>Microsoft, Databricks and Claude certifications</small></div>
+        <div><strong class="gt"><span data-n="14">14</span></strong><small>projects and architectures</small></div>
+      </div>
+    </div>
+
+<style>
+.stage{position:relative;padding:28px 8px}
+.con{position:relative;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:0 30px 80px -30px #1e1b4b66;transition:transform .3s ease-out}
+.con .bar{display:flex;align-items:center;gap:6px;margin-bottom:18px}
+.con .bar i{width:11px;height:11px;border-radius:50%;background:#ff5f57}.con .bar i:nth-child(2){background:#febc2e}.con .bar i:nth-child(3){background:#28c840}
+.con .bar span{margin-left:10px;font-size:13px;color:var(--mute);font-weight:600}
+.row{display:grid;grid-template-columns:7.5em minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
+.row b{font-size:15px;display:flex;align-items:center;gap:8px}
+.row b i{width:12px;height:12px;border-radius:4px;background:var(--c)}
+.trk{height:10px;border-radius:99px;background:var(--bg2);overflow:hidden}
+.trk div{height:100%;border-radius:99px;background:var(--c);animation:fill 3.2s ease-in-out infinite;animation-delay:var(--d)}
+@keyframes fill{0%{width:8%}60%{width:100%}100%{width:100%}}
+.row small{font-size:13px;color:var(--mute);white-space:nowrap}
+.ask{margin-top:14px;padding:14px;border-radius:14px;background:var(--bg2);font-size:14px}
+.ask p{margin:0;font-size:14px;color:var(--ink)}
+.ask .q{color:var(--mute);margin-bottom:6px}
+.dots i{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--pri);margin-left:3px;animation:blink 1.2s infinite}
+.dots i:nth-child(2){animation-delay:.2s}.dots i:nth-child(3){animation-delay:.4s}
+@keyframes blink{50%{opacity:.2}}
+.fl{position:absolute;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 14px;box-shadow:0 18px 40px -18px #1e1b4b77;font-size:13px;font-weight:700;display:flex;align-items:center;gap:10px;animation:bob 5s ease-in-out infinite}
+.fl em{font-style:normal;width:32px;height:32px;border-radius:9px;display:grid;place-items:center;color:#fff;font-size:14px}
+.f1{top:-4px;right:-6px}.f1 em{background:var(--grad)}
+.f2{bottom:-6px;left:-10px;animation-delay:-2.5s}.f2 em{background:var(--co)}
+.f3{top:-6px;left:-8px;animation-delay:-1.2s}
+@media(max-width:1100px){.f3{display:none}}.f3 em{background:linear-gradient(135deg,#ff3621,#f59e0b)}
+@keyframes bob{50%{transform:translateY(-10px)}}
+@media(max-width:520px){.row{grid-template-columns:6em minmax(0,1fr)}.row small{display:none}.f1{right:0}.f2{left:0}.f3{display:none}}
+</style>
+    <div class="stage">
+      <div class="con" id="con">
+        <div class="bar"><i></i><i></i><i></i><span>lakehouse · pipeline run</span></div>
+        <div class="row" style="--c:#7b86a6;--d:0s"><b><i></i>Sources</b><div class="trk"><div></div></div><small>ADF ingest</small></div>
+        <div class="row" style="--c:var(--bronze);--d:.3s"><b><i></i>Bronze</b><div class="trk"><div></div></div><small>raw Delta</small></div>
+        <div class="row" style="--c:var(--silver);--d:.6s"><b><i></i>Silver</b><div class="trk"><div></div></div><small>cleaned</small></div>
+        <div class="row" style="--c:var(--gold);--d:.9s"><b><i></i>Gold</b><div class="trk"><div></div></div><small>business-ready</small></div>
+        <div class="row" style="--c:var(--pri);--d:1.2s"><b><i></i>GenAI</b><div class="trk"><div></div></div><small>RAG + agents</small></div>
+        <div class="ask"><p class="q">“Which markets missed forecast last quarter?”</p><p>Querying gold layer with text-to-SQL<span class="dots"><i></i><i></i><i></i></span></p></div>
+      </div>
+      <div class="fl f1"><em>★</em>Azure Solutions Architect Expert</div>
+      <div class="fl f2"><em>FB</em>Microsoft Fabric · DP-700</div>
+      <div class="fl f3"><em>DB</em>Databricks Professional</div>
+    </div>
+  </div>
+</header>
+
+<style>
+.mq{border-block:1px solid var(--line);background:var(--bg2);overflow:hidden;padding:18px 0}
+.mq .t{display:flex;width:max-content;animation:slide 40s linear infinite}
+.mq:hover .t{animation-play-state:paused}
+.mq span{font-weight:700;color:var(--mute);padding:0 28px;white-space:nowrap;font-size:16px}
+.mq span::before{content:"◆";color:var(--cy);margin-right:28px;font-size:10px;vertical-align:middle}
+@keyframes slide{to{transform:translateX(-50%)}}
+</style>
+<div class="mq" aria-label="Technologies"><div class="t" id="mq"></div></div>
+
+<style>
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.tabs button{font:inherit;font-weight:700;font-size:15px;min-height:44px;padding:0 20px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--mute);cursor:pointer;transition:all .2s}
+.tabs button:hover{color:var(--ink);border-color:var(--pri)}
+.tabs button[aria-pressed=true]{background:var(--grad);color:#fff;border-color:transparent}
+.tabs button small{opacity:.75;margin-left:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:22px}
+.cd{position:relative;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:12px;transition:transform .25s,box-shadow .25s,border-color .25s;animation:up .45s both}
+.cd:hover{transform:translateY(-6px);box-shadow:0 24px 50px -24px #4f46e566;border-color:color-mix(in srgb,var(--pri) 45%,var(--line))}
+.cd .top{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.ic{width:46px;height:46px;border-radius:13px;display:grid;place-items:center;color:#fff;font-weight:800;font-size:15px;background:var(--g)}
+.st{font-size:13px;font-weight:700;padding:4px 11px;border-radius:99px;white-space:nowrap}
+.st.live{background:#22c55e22;color:light-dark(#15803d,#4ade80)}
+.st.dev{background:#f59e0b22;color:light-dark(#b45309,#fbbf24)}
+.st.des{background:#4f46e51f;color:light-dark(#4338ca,#a5b4fc)}
+.cd h3{font-size:21px}
+.cd .k{font-size:14px;color:var(--mute);margin:-6px 0 0;font-weight:600}
+.cd p{margin:0}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:5px;padding:10px;border-radius:12px;background:var(--bg2);font-size:13px;font-weight:600}
+.flow span{background:var(--card);border:1px solid var(--line);border-radius:7px;padding:3px 8px}
+.flow span:last-child{background:var(--grad);color:#fff;border-color:transparent}
+.flow i{font-style:normal;color:var(--cy);font-weight:800}
+.cd ul{margin:0;padding-left:18px;color:var(--mute);font-size:15px}
+.cd li{margin:4px 0}
+.cd li::marker{color:var(--cy)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:4px}
+.tags span{font-size:13px;font-weight:600;border-radius:7px;padding:3px 9px;background:var(--bg2);color:var(--mute)}
+.uh{font-size:14px;font-weight:800;margin:4px 0 -4px!important}
+.uc{display:flex;flex-wrap:wrap;gap:6px}
+.uc span{font-size:13px;font-weight:600;padding:3px 10px;border-radius:99px;background:#ff5c7a1f;color:light-dark(#be123c,#fda4af)}
+.note{font-size:14px;color:var(--mute);margin-top:22px}
+</style>
+<section class="band" id="work">
+  <div class="wrap">
+    <h2>Projects and <span class="gt">architectures</span></h2>
+    <p class="lead">Lakehouse delivery, my own AI builds and eight enterprise GenAI patterns on Azure. Client work is described without confidential names or figures.</p>
+    <div class="tabs" role="group" aria-label="Filter projects" id="tabs">
+      <button type="button" data-f="all" aria-pressed="true">All</button>
+      <button type="button" data-f="data" aria-pressed="false">Data engineering</button>
+      <button type="button" data-f="build" aria-pressed="false">AI builds</button>
+      <button type="button" data-f="arch" aria-pressed="false">GenAI architectures</button>
+    </div>
+    <div class="grid" id="grid"></div>
+    <p class="note">Status shows how far each one has gone: in production, in development, or designed.</p>
+  </div>
+</section>
+
+<style>
+.exp{background:var(--bg2)}
+.tl{list-style:none;margin:0;padding:0 0 0 28px;position:relative}
+.tl::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:3px;border-radius:3px;background:var(--grad)}
+.tl li{position:relative;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin-bottom:16px;transition:transform .25s}
+.tl li:hover{transform:translateX(6px)}
+.tl li::before{content:"";position:absolute;left:-28px;top:24px;width:17px;height:17px;border-radius:50%;background:var(--card);border:4px solid var(--pri)}
+.tl time{font-size:14px;font-weight:700;color:var(--pri);white-space:nowrap}
+.tl h3{font-size:20px;margin:4px 0 6px}
+.tl ul{margin:0;padding-left:18px;color:var(--mute);font-size:15px}
+.tl ul li{position:static;background:none;border:0;padding:0;margin:3px 0;border-radius:0;transition:none}
+.tl ul li:hover{transform:none}
+.tl ul li::before{display:none}
+.tl ul li::marker{color:var(--cy)}
+</style>
+<section class="band exp" id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <p class="lead">Twelve-plus years, from signal data and QA to data science, streaming platforms, lakehouses and enterprise GenAI.</p>
+    <ol class="tl">
+      <li><time>Apr 2022 – Oct 2026</time><h3>Application Developer (Azure Data Engineer & Solution Architect) · IBM</h3><ul><li>Solution architect for enterprise data engagements: target-state designs across Microsoft Fabric, ADF, Azure Databricks, ADLS Gen2 and Azure SQL</li><li>Scalable ETL/ELT and unified analytics with Fabric (Lakehouse, Dataflows, OneLake), ADF and Databricks PySpark, plus Spark performance tuning</li><li>Azure DevOps CI/CD for Fabric, ADF and Databricks assets, secured with Key Vault and RBAC</li><li>Architected and deployed GenAI solutions with Azure AI Foundry and Azure OpenAI, including RAG pipelines with vector search and automated prompt evaluation</li><li>Responsible AI governance: access controls, privacy guardrails and content filtering; led Agile delivery with business and technical stakeholders</li></ul></li>
+      <li><time>Jan 2020 – Apr 2022</time><h3>Senior Consultant (Digital Solution Engineer) · NTT DATA</h3><ul><li>Architected an end-to-end Lambda architecture on Azure unifying real-time streaming and large-scale batch</li><li>Low-latency streaming with Apache Kafka, Apache NiFi, Azure Event Hubs and Azure Functions</li><li>Batch ETL/ELT with Azure Databricks, ADF and Azure Synapse Analytics feeding Power BI</li><li>FastAPI REST services, Angular front ends, RabbitMQ event-driven microservices and containerised CI/CD</li></ul></li>
+      <li><time>2019 – 2020</time><h3>Data Scientist · Skoruz Technologies</h3><ul><li>Built and trained ML models on Databricks with Spark-based data preparation, feature engineering and evaluation</li></ul></li>
+      <li><time>Aug 2016 – Jul 2018</time><h3>Engineer · Mylan</h3><ul><li>Analysed pharma operations and quality data for compliance decisions and automated recurring extraction and reporting workflows</li></ul></li>
+      <li><time>Nov 2015 – May 2016</time><h3>Associate QA Engineer · Sequretek</h3><ul><li>Validated cyber log ingestion and parsing; automated test cases with Python</li></ul></li>
+      <li><time>2012 – 2014</time><h3>Technical Support Engineer · Efftronics Systems</h3><ul><li>Analysed digital data from railway signalling relays and prepared fault detection reports</li></ul></li>
+    </ol>
+  </div>
+</section>
+
+<style>
+.sk{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:20px}
+.sk>div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;transition:transform .25s,box-shadow .25s}
+.sk>div:hover{transform:translateY(-6px);box-shadow:0 24px 50px -24px #06b6d455}
+.sk .hd{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.sk h3{font-size:18px}
+.sk .hd small{display:block;font-size:13px;color:var(--pri);font-weight:700}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:13px;font-weight:600;padding:4px 10px;border-radius:99px;background:var(--bg2);color:var(--ink);border:1px solid var(--line)}
+.sk .feat{border-color:color-mix(in srgb,var(--pri) 50%,var(--line));background:linear-gradient(var(--card),var(--card)) padding-box,var(--grad) border-box;border:2px solid transparent}
+</style>
+<section class="band" id="skills">
+  <div class="wrap">
+    <h2>Modern <span class="gt">tech stack</span></h2>
+    <p class="lead">Fabric and Databricks lakehouses, real-time and batch pipelines, and the GenAI layer on top: agents, RAG and MCP across Azure and AWS.</p>
+    <div class="sk">
+      <div class="feat"><div class="hd"><span class="ic" style="--g:linear-gradient(135deg,#0f9d8a,#06b6d4)">FB</span><div><h3>Microsoft Fabric</h3><small>My preferred platform</small></div></div><div class="chips"><span>OneLake</span><span>Lakehouse</span><span>Warehouse</span><span>Data Pipelines</span><span>Notebooks</span><span>Dataflows Gen2</span><span>Eventstream</span><span>Real-Time Intelligence</span><span>Power BI</span></div></div>
+      <div class="feat"><div class="hd"><span class="ic" style="--g:linear-gradient(135deg,#ff3621,#f59e0b)">DB</span><div><h3>Azure Databricks</h3><small>Associate + Professional certified</small></div></div><div class="chips"><span>Unity Catalog</span><span>Delta Live Tables</span><span>Workflows</span><span>Delta Lake</span><span>PySpark</span><span>Spark SQL</span><span>MLflow</span><span>Databricks SQL</span></div></div>
+      <div class="feat"><div class="hd"><span class="ic" style="--g:linear-gradient(135deg,#2563eb,#06b6d4)">AZ</span><div><h3>Azure data platform</h3></div></div><div class="chips"><span>Azure Data Factory</span><span>Azure Synapse Analytics</span><span>ADLS Gen2</span><span>Blob Storage</span><span>Azure SQL</span><span>Event Hubs</span><span>Microsoft Purview</span><span>Kafka</span><span>NiFi</span></div></div>
+      <div class="feat"><div class="hd"><span class="ic" style="--g:var(--grad)">AI</span><div><h3>GenAI and agents</h3></div></div><div class="chips"><span>Azure OpenAI</span><span>Azure AI Foundry</span><span>Azure AI Search</span><span>Amazon Bedrock</span><span>RAG</span><span>Vector search</span><span>AI agents</span><span>LangChain</span><span>LangGraph</span><span>MCP</span><span>Prompt engineering</span><span>Claude</span></div></div>
+      <div><div class="hd"><span class="ic" style="--g:linear-gradient(135deg,#8b5cf6,#ec4899)">ML</span><div><h3>ML and analytics</h3></div></div><div class="chips"><span>Azure ML</span><span>MLflow</span><span>Predictive analytics</span><span>Power BI</span><span>Python ML</span></div></div>
+      <div><div class="hd"><span class="ic" style="--g:linear-gradient(135deg,#f2b632,#ff5c7a)">CD</span><div><h3>DevOps and security</h3></div></div><div class="chips"><span>Azure DevOps</span><span>YAML pipelines</span><span>CI/CD</span><span>Docker</span><span>Git</span><span>Key Vault</span><span>Entra ID</span><span>RBAC</span><span>Azure Functions</span></div></div>
+      <div><div class="hd"><span class="ic" style="--g:linear-gradient(135deg,#f59e0b,#d97706)">AW</span><div><h3>AWS</h3></div></div><div class="chips"><span>Glue</span><span>Athena</span><span>Lambda</span><span>S3</span><span>EC2</span><span>Bedrock</span></div></div>
+      <div><div class="hd"><span class="ic" style="--g:linear-gradient(135deg,#64748b,#a8b4c4)">PG</span><div><h3>Programming</h3></div></div><div class="chips"><span>Python</span><span>PySpark</span><span>SQL</span><span>Scala</span><span>C#</span><span>ASP.NET</span><span>FastAPI</span><span>Angular</span></div></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.certs{background:#0b0f1f;color:#eef0ff;position:relative;overflow:hidden}
+.certs h2{color:#fff}
+.certs .lead{color:#a3a9c9}
+.certs .blob{opacity:.3}
+.certs .wrap{position:relative;z-index:1}
+.cl{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:12px}
+.cl div{border:1px solid #ffffff1f;background:#ffffff0a;border-radius:14px;padding:14px 16px;display:flex;gap:14px;align-items:center;transition:transform .2s,background .2s,border-color .2s}
+.cl div:hover{transform:translateY(-3px);background:#ffffff14;border-color:#06b6d488}
+.cl b{font-weight:800;white-space:nowrap;font-size:15px;min-width:5.2em;color:#67e8f9}
+.cl span{font-size:15px;color:#d7dbf5}
+.cl .top{grid-column:1/-1;background:linear-gradient(120deg,#4f46e555,#06b6d433);border-color:#818cf8}
+.cl .top b{color:#fff}
+</style>
+<section class="band certs" id="certifications">
+  <div class="blob b1"></div><div class="blob b2"></div>
+  <div class="wrap">
+    <h2>Certifications</h2>
+    <p class="lead">Fifteen certifications across Microsoft, Databricks and Anthropic Claude, plus postgraduate study in data science and AI at IIT Roorkee.</p>
+    <div class="cl" id="cl"></div>
+  </div>
+</section>
+
+<style>
+.cta2{position:relative;border-radius:28px;background:var(--grad);color:#fff;padding:clamp(32px,5vw,64px);overflow:hidden;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px 48px;align-items:center}
+.cta2::after{content:"";position:absolute;width:360px;height:360px;border-radius:50%;background:#ffffff1f;right:-90px;top:-140px}
+.cta2 h2{color:#fff}
+.cta2 p{margin:0;color:#e0f7ff;font-size:17px;max-width:52ch}
+.cta2 dl{position:relative;z-index:1;margin:0;display:grid;gap:12px;background:#ffffff1f;border:1px solid #ffffff40;border-radius:18px;padding:20px}
+.cta2 dt{font-size:13px;font-weight:700;color:#d6f4ff}
+.cta2 dd{margin:0 0 4px;font-weight:700;overflow-wrap:anywhere}
+.cta2 dd a{color:#fff}
+footer{padding:28px max(5vw,16px);font-size:14px;color:var(--mute);text-align:center}
+@media(max-width:800px){.cta2{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="contact">
+  <div class="wrap cta2">
+    <div>
+      <h2>Let's connect</h2>
+      <p>Open to better opportunities as a Lead or Senior Data Engineer, Data Architect or GenAI Solutions Architect. I'm especially keen on Microsoft Fabric roles, along with Azure Databricks lakehouse platforms and AI on enterprise data.</p>
+      <div class="cta" style="margin-top:24px"><a class="btn s" href="mailto:sudheer.ponnana@gmail.com">✉ Email me</a></div>
+    </div>
+    <dl>
+      <dt>Email</dt><dd><a href="mailto:sudheer.ponnana@gmail.com">sudheer.ponnana@gmail.com</a></dd>
+      <dt>Phone</dt><dd><a href="tel:+918520866827">+91 85208 66827</a></dd>
+      <dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/sudheerkumar0234/">linkedin.com/in/sudheerkumar0234</a></dd>
+      <dt>Location</dt><dd>Bangalore, India</dd>
+    </dl>
+  </div>
+</section>
+<footer>© 2026 Sudheer Kumar Ponnana · Built with Azure-grade care</footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+const tech=['Microsoft Fabric','OneLake','Azure Databricks','Unity Catalog','Delta Live Tables','Azure Data Factory','Azure Synapse Analytics','Delta Lake','PySpark','Event Hubs','Kafka','Microsoft Purview','Azure AI Foundry','Azure OpenAI','Azure AI Search','LangGraph','MCP','Amazon Bedrock','MLflow','Azure DevOps','Docker','FastAPI','Python'];
+document.getElementById('mq').innerHTML=[...tech,...tech].map(t=>`<span>${esc(t)}</span>`).join('');
+
+const G={data:'linear-gradient(135deg,#d08a52,#f2b632)',build:'linear-gradient(135deg,#ff5c7a,#f59e0b)',arch:'linear-gradient(135deg,#4f46e5,#06b6d4)'};
+const items=[
+ {c:'data',ic:'LH',st:['live','In production'],t:'Enterprise lakehouse on Fabric and Databricks',k:'IBM · global consumer goods client',
+  d:'Target-state data platform that feeds business reporting across markets, with unified analytics on Fabric and Databricks.',
+  flow:['Sources','Data Factory','OneLake / ADLS','Bronze','Silver','Gold'],
+  pts:['ETL/ELT with Fabric Lakehouse, Dataflows and OneLake, ADF and Databricks PySpark','Spark optimisation for high-volume batch ingestion','CI/CD for Fabric, ADF and Databricks assets with Key Vault and RBAC'],
+  tags:['Microsoft Fabric','Azure Databricks','Data Factory','Delta Lake','Azure DevOps']},
+ {c:'arch',ic:'GF',st:['live','Deployed'],t:'Enterprise GenAI on Azure AI Foundry',k:'IBM · client data estate',
+  d:'LLM solutions grounded in proprietary client data held in Databricks and Fabric.',
+  flow:['Fabric / Databricks','Embeddings','Vector search','Azure OpenAI','Evaluated answer'],
+  pts:['End-to-end RAG pipelines with vector search over client data','Prompt engineering with automated evaluation in AI Foundry','Responsible AI: RBAC, privacy guardrails and content filtering'],
+  tags:['Azure AI Foundry','Azure OpenAI','RAG','Databricks','Fabric']},
+ {c:'data',ic:'RT',st:['live','Delivered'],t:'Lambda architecture for real-time and batch',k:'NTT DATA · enterprise client',
+  d:'One Azure platform that unified high-throughput streaming with large-scale batch processing.',
+  flow:['Kafka / NiFi','Event Hubs','Functions','Databricks + Synapse','Power BI'],
+  pts:['Low-latency event ingestion with Kafka, NiFi, Event Hubs and Azure Functions','Batch ETL/ELT with Databricks, ADF and Synapse for Power BI','FastAPI and Angular apps exposing real-time insights; RabbitMQ microservices'],
+  tags:['Event Hubs','Kafka','Azure Synapse','Databricks','FastAPI']},
+ {c:'build',ic:'AM',st:['dev','In development'],t:'AI data mapping copilot',k:'Personal build · inspired by TextQL and DataMate',
+  d:'A multi-agent app that takes a new dataset from raw files to a loaded, documented model.',
+  flow:['Excel sources','Profiling','Logical mapping','ERD','Databricks'],
+  pts:['Agents for exploratory analysis, profiling and logical mapping','Generates an ERD and loads mapped data into Databricks','Azure Blob and Azure OpenAI, AWS connectivity planned'],
+  tags:['Multi-agent','RAG','Azure OpenAI','Databricks','Python']},
+ {c:'build',ic:'PJ',st:['dev','In development'],t:'Low-cost PDF to JSON extraction',k:'Personal build · document AI',
+  d:'Reads PDFs and returns exact text as clean, structured JSON, to replace a costly commercial OCR service.',
+  flow:['PDF','Page type check','OCR or text extract','Clean JSON'],
+  pts:['Benchmarked pdfplumber, PaddleOCR, Docling, Ollama and AWS Textract','Chooses the extractor per page: digital text or scanned image','Normalises output into one JSON schema'],
+  tags:['Python','PaddleOCR','Docling','AWS Textract']},
+ {c:'build',ic:'VA',st:['dev','Early build'],t:'Open-source voice assistant',k:'Personal build · speech AI',
+  d:'Listens to spoken questions and answers them, using only free and open-source components.',
+  flow:['Microphone','Speech-to-text','LLM','Text-to-speech'],
+  pts:['Speech-to-text, language model and voice output in one loop','Runs without paid APIs'],
+  tags:['Speech-to-text','LLM','Open source']},
+ {c:'arch',ic:'MA',t:'Enterprise multi-agent GenAI orchestration platform',k:'Multi-agent · supervisor pattern',
+  d:'A centralized multi-agent architecture where a supervisor agent interprets requests, delegates tasks to specialized agents across enterprise applications, data platforms and business systems, coordinates execution and consolidates responses.',
+  flow:['Request','Supervisor agent','Docs · analytics · data-ops · API agents','Merged answer'],
+  pts:['Supervisor agent for task decomposition, agent routing and response aggregation','Specialized agents for document intelligence, sales analytics, data engineering operations and enterprise API integrations','Azure OpenAI for reasoning, natural language understanding and structured responses','RAG-based knowledge retrieval with Azure AI Search','Azure Databricks and Azure SQL for business analytics and data retrieval','Agent tools built as Python functions, REST APIs and MCP servers','Sequential, parallel and conditional orchestration patterns','Inter-agent communication and structured response handling','Microsoft Entra ID, RBAC, Managed Identity and Azure Key Vault for security','Execution tracing, error handling and monitoring with Application Insights'],
+  uc:[],
+  tags:['Microsoft Foundry','Azure OpenAI','Agent Framework','Python','FastAPI','Azure AI Search','Azure Databricks','Azure SQL','MCP','REST APIs','Azure Functions','Entra ID','Application Insights']},
+ {c:'arch',ic:'SH',t:'Agentic AI data pipeline monitoring and self-healing assistant',k:'Agentic AI · operations',
+  d:'Automates pipeline failure investigation, root cause analysis and recovery recommendations across Azure Data Factory and Azure Databricks, combining event-driven processing, LLM reasoning, RAG retrieval and API-driven tool execution.',
+  flow:['ADF / Databricks failure','Azure Monitor','Event Grid','Service Bus','Agent + RAG','Approved fix'],
+  pts:['Event-driven failure detection with Azure Monitor, Event Grid and Azure Service Bus','Python orchestration that receives failure events and starts AI investigation workflows','Azure OpenAI for error interpretation, reasoning and resolution recommendations','RAG on Azure AI Search over historical incidents, technical documentation and known resolutions','Custom tools that fetch Databricks job runs, cluster logs and ADF activity details through REST APIs','Agent-based tool selection and execution with Microsoft Foundry Agent Service and Agent Framework','Root cause workflows for schema mismatches, authentication failures, cluster errors, data quality and connectivity issues','Controlled recovery actions with human approval for sensitive operations','Retries, execution tracking, audit logging and monitoring with Application Insights'],
+  uc:[],
+  tags:['Azure OpenAI','Microsoft Foundry','Azure Databricks','Azure Data Factory','Azure AI Search','Azure Monitor','Event Grid','Service Bus','Python','FastAPI','MCP','REST APIs','RAG','Agentic AI']},
+ {c:'arch',ic:'RG',t:'Enterprise document intelligence and RAG assistant',k:'Retrieval-augmented generation',
+  d:'Contextual information retrieval and grounded question answering across unstructured enterprise documents, with ingestion through Azure Blob Storage and Azure AI Document Intelligence for text, tables, layouts and metadata from PDFs, Word files and scans.',
+  flow:['Blob Storage','Document Intelligence','Chunk + embed','AI Search hybrid','GPT answer + sources'],
+  pts:['Document ingestion pipelines with Python and Azure Functions','OCR, layout analysis and table recognition with Azure AI Document Intelligence','Chunking strategies with configurable size, overlap and metadata enrichment','Azure OpenAI embedding models to vectorize document chunks','Azure AI Search with vector, keyword and hybrid retrieval','RAG orchestration in Python and FastAPI building context-aware prompts','Azure OpenAI GPT models for grounded responses and contextual Q&A','Source attribution, document references, relevance filtering and fallback handling','Azure Key Vault, Managed Identity and Application Insights for security and observability'],
+  uc:[],
+  tags:['Azure OpenAI','Azure AI Search','Azure AI Document Intelligence','Azure Blob Storage','Python','FastAPI','RAG','Vector embeddings','Semantic search','Streamlit']},
+ {c:'arch',ic:'SQ',t:'Conversational enterprise data analytics with text-to-SQL',k:'Natural language to SQL',
+  d:'Business users query enterprise data platforms with conversational questions instead of writing SQL; Azure OpenAI, metadata-driven retrieval and SQL execution turn questions into optimized, validated queries.',
+  flow:['Question','Schema retrieval','SQL generation','Validation','Databricks SQL / Azure SQL','Answer'],
+  pts:['Azure OpenAI for natural language understanding and SQL generation','Metadata retrieval on Azure AI Search for table schemas, column definitions and business terminology','RAG that supplies schema context and business rules to the LLM','Python components for SQL generation and validation','Query execution on Azure Databricks SQL Warehouse and Azure SQL','Syntax validation, approved-table restrictions and read-only query controls','Query execution monitoring and error handling','Result interpretation and natural-language responses','Conversation history for contextual follow-up questions','Role-based data access and audit logging'],
+  uc:[],
+  tags:['Azure OpenAI','Azure AI Search','Azure Databricks SQL','Azure SQL','Python','FastAPI','RAG','Text-to-SQL','SQL','Semantic retrieval','Microsoft Entra ID']},
+ {c:'arch',ic:'MM',t:'Multimodal GenAI intelligent document processing platform',k:'Multimodal AI',
+  d:'Processes PDFs, scanned images, photographs and business forms by combining Azure AI Document Intelligence with vision-capable Azure OpenAI models, turning document data into structured, enterprise-ready outputs.',
+  flow:['Blob Storage','Document Intelligence + vision model','Validated JSON','Azure SQL / Databricks'],
+  pts:['Document ingestion pipelines on Azure Blob Storage','OCR, layout extraction, table recognition and key-value extraction with Document Intelligence','Image processing and document classification workflows in Python','Vision-capable Azure OpenAI models for visual understanding and complex images','Structured JSON generation for extracted information','Validation rules, data normalization and confidence-based exception handling','Integration of extracted data with Azure SQL and Databricks','Document metadata management and processing status tracking','Secure storage, logging and monitoring'],
+  uc:['Invoice processing and validation','Purchase order extraction','Contract and policy analysis','Image-based inspection and classification','Automated enterprise document processing'],
+  tags:['Azure OpenAI','Vision models','Azure AI Document Intelligence','Azure Blob Storage','Python','Azure Functions','Azure SQL','Azure Databricks','OCR','JSON','FastAPI']},
+ {c:'arch',ic:'FC',t:'Enterprise GenAI API integration and function-calling assistant',k:'Tool use · function calling',
+  d:'Connects LLM capabilities with enterprise business applications through secure API integrations and function calling, so users work with enterprise systems in natural language under controlled execution, authorization and business validation.',
+  flow:['Request','Function calling','MCP tools','API Management','ERP / business APIs','Approval for writes'],
+  pts:['Azure OpenAI function calling to identify and invoke the right business operations','Python tools for enterprise REST APIs','Azure Functions for serverless integration and business logic','Azure API Management for routing, throttling, authentication and governance','MCP-based tool interfaces exposing enterprise capabilities to AI agents','ERP and transactional integration for purchase orders, inventory status and operations','Structured input and output validation with error handling','Microsoft Entra ID, Managed Identity and Key Vault for authentication','Human approval and authorization controls for sensitive write operations','Monitoring, API execution tracking and audit logging'],
+  uc:[],
+  tags:['Azure OpenAI','Function calling','MCP','Python','FastAPI','Azure Functions','API Management','REST APIs','ERP integration','Microsoft Entra ID','Azure Key Vault','Application Insights']},
+ {c:'arch',ic:'EV',t:'Event-driven GenAI platform for intelligent enterprise operations',k:'Event-driven architecture',
+  d:'Processes operational events, triggers intelligent analysis and automates notifications and workflow recommendations, combining Azure messaging, serverless compute, Azure OpenAI and RAG for near-real-time intelligence.',
+  flow:['Event Grid / Service Bus','Azure Functions','GPT + RAG','Notifications and actions'],
+  pts:['Event-driven integration with Azure Event Grid and Azure Service Bus','Azure Functions that process events and trigger GenAI workflows','Azure Monitor and Application Insights for event collection and observability','Azure OpenAI for contextual event analysis and summarization','RAG on Azure AI Search over historical incidents and operational documentation','Asynchronous, message-driven orchestration','Retry policies, dead-letter handling and idempotent event processing','Notification workflows through enterprise APIs and communication services','Security, monitoring and execution auditing'],
+  uc:['Automated pipeline failure investigation','Intelligent production incident notifications','Real-time operational anomaly analysis','Automated business event summarization','Event-triggered workflow recommendations'],
+  tags:['Azure Event Grid','Azure Service Bus','Azure Functions','Azure OpenAI','Azure AI Search','Azure Monitor','Application Insights','Python','REST APIs','RAG','Agentic AI']},
+ {c:'arch',ic:'FT',t:'Domain-specific GenAI model customization and fine-tuning platform',k:'Custom LLM',
+  d:'Adapts foundation models for specialized enterprise tasks, structured responses and industry-specific language, with curated training data, evaluation, fine-tuning workflows and controlled deployment.',
+  flow:['Curated data','Foundry model catalog','Fine-tune','Evaluate vs baseline','Versioned endpoint'],
+  pts:['Training data preparation and preprocessing pipelines in Python','Dataset curation, cleaning, formatting and validation workflows','Azure AI Foundry model catalog for model selection and evaluation','Fine-tuning workflows for supported models and deployment configurations','Evaluation on task accuracy, response quality and consistency','Model versioning and deployment lifecycle management','Inference endpoints integrated with Python applications','Monitoring, security and responsible AI controls','Benchmarking fine-tuned models against baseline foundation models'],
+  uc:[],
+  tags:['Microsoft Foundry','Azure OpenAI','Python','Foundation models','Fine-tuning','Model evaluation','Azure Machine Learning','Azure Storage','REST APIs','Responsible AI']}
+];
+const card=p=>{const st=p.st||['des','Designed'];return `<article class="cd"><div class="top"><span class="ic" style="--g:${G[p.c]}">${esc(p.ic)}</span><span class="st ${st[0]}">${esc(st[1])}</span></div><h3>${esc(p.t)}</h3><p class="k">${esc(p.k)}</p><p>${esc(p.d)}</p><div class="flow">${p.flow.map(x=>`<span>${esc(x)}</span>`).join('<i aria-hidden="true">→</i>')}</div><ul>${p.pts.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>${p.uc&&p.uc.length?`<p class="uh">Business use cases</p><div class="uc">${p.uc.map(x=>`<span>${esc(x)}</span>`).join('')}</div>`:''}<div class="tags">${p.tags.map(x=>`<span>${esc(x)}</span>`).join('')}</div></article>`};
+const grid=document.getElementById('grid'),tabs=document.getElementById('tabs');
+const show=f=>{grid.innerHTML=items.filter(p=>f==='all'||p.c===f).map(card).join('')};
+for(const b of tabs.querySelectorAll('button')){const n=b.dataset.f==='all'?items.length:items.filter(p=>p.c===b.dataset.f).length;b.insertAdjacentHTML('beforeend',`<small>${n}</small>`)}
+tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;for(const x of tabs.querySelectorAll('button'))x.setAttribute('aria-pressed',x===b);show(b.dataset.f)});
+show('all');
+
+const certs=[['Expert','Microsoft Certified: Azure Solutions Architect Expert',1],['Databricks','Databricks Certified Data Engineer Professional'],['Databricks','Databricks Certified Data Engineer Associate'],['DP-750','Azure Databricks Data Engineer Associate'],['DP-700','Fabric Data Engineer Associate'],['DP-203','Azure Data Engineer Associate'],['AI-102','Azure AI Engineer Associate'],['Claude','Claude Certified Architect, Foundations'],['Claude','Claude Certified Associate, Foundations'],['DP-100','Azure Data Scientist Associate'],['AZ-204','Azure Developer Associate'],['AZ-104','Azure Administrator Associate'],['AZ-220','Azure IoT Developer Specialty'],['AI-900','Azure AI Fundamentals'],['DP-900','Azure Data Fundamentals'],['IIT Roorkee','Post Graduate Certificate Programme, Applied Data Science and Artificial Intelligence',1]];
+document.getElementById('cl').innerHTML=certs.map(c=>`<div${c[2]?' class="top"':''}><b>${esc(c[0])}</b><span>${esc(c[1])}</span></div>`).join('');
+
+const roles=['Lead Azure Data Engineer','Solution Architect','Microsoft Fabric Engineer','Databricks Professional','GenAI and Agentic AI Builder'];
+const role=document.getElementById('role');let ri=0;
+if(!reduce)setInterval(()=>{ri=(ri+1)%roles.length;role.innerHTML=`<span>${esc(roles[ri])}</span>`},2800);
+
+if(!reduce)for(const el of document.querySelectorAll('[data-n]')){const n=+el.dataset.n;let i=0;const step=()=>{i++;el.textContent=Math.round(n*i/40);if(i<40)requestAnimationFrame(step)};el.textContent='0';requestAnimationFrame(step)}
+
+const nav=document.getElementById('nav'),prog=document.getElementById('prog');
+const onScroll=()=>{const h=document.documentElement;nav.classList.toggle('on',h.scrollTop>10);prog.style.width=(h.scrollTop/Math.max(1,h.scrollHeight-h.clientHeight)*100)+'%'};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+const con=document.getElementById('con');
+if(!reduce&&matchMedia('(hover:hover)').matches){const st=con.parentElement;st.addEventListener('mousemove',e=>{const r=st.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;con.style.transform=`perspective(900px) rotateY(${x*8}deg) rotateX(${-y*8}deg)`});st.addEventListener('mouseleave',()=>{con.style.transform=''})}
+}
+</script>
+</body>
+</html>
